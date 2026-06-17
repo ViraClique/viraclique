@@ -1,4 +1,4 @@
-# ViraClique — projeto React
+# ViraClique
 
 Landing page da ViraClique convertida do HTML estático para uma aplicação React com Vite.
 
