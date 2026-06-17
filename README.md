@@ -54,7 +54,7 @@ Nesse arquivo você pode trocar:
 ## Estrutura principal
 
 ```text
-viraclique-react/
+viraclique/
 ├── public/
 │   └── assets/
 ├── src/
